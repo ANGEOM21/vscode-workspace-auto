@@ -1,0 +1,7 @@
+{
+  "name": "vscodews",
+  "version": "1.0.0",
+  "bin": {
+    "vscodews": "./index.js"
+  }
+}
