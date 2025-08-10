@@ -32,7 +32,7 @@ vscodews -d <path_ke_folder_project>
 **Contoh:**
 
 ```sh
-vscodews -d D:\pemograman\react
+vscodews -d D:\<path-folder-project>
 ```
 
 Perintah ini akan:
